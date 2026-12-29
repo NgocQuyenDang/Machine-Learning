@@ -1,4 +1,4 @@
-# Ứng dụng Học máy trong Dự đoán Tuổi thọ Trung bình Các Quốc gia
+# Ứng dụng Học máy trong dự đoán tuổi thọ trung bình của các quốc gia
 
 [![Notebook](https://img.shields.io/badge/Code-Project.ipynb-F37626?logo=jupyter&logoColor=white)](./Project.ipynb)
 [![Report](https://img.shields.io/badge/B%C3%A1o%20c%C3%A1o-Report.pdf-B31B1B?logo=adobeacrobatreader&logoColor=white)](./Report.pdf)
